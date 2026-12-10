@@ -11,7 +11,7 @@ jobs:
       matrix:
         # Enter the OS to use
         # And the version of Blender to install
-        os: ['ubuntu-latest','windows-latest', 'macos-latest']
+        os: ['ubuntu-latest','windows-latest', 'macos-latest-large']
         blender_version: ['5.3']
     runs-on: ${{ matrix.os }}
 
